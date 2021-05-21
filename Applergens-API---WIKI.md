@@ -1,4 +1,3 @@
-# Applergens - API WIKI
 Esta es la API que utiliza Applergens, que hace de intermediaria entre las aplicaciones (APP/Desktop) y la base de datos, permitiendo gestionar la información de usuarios, restaurantes, alergias y platos, asegurando el correcto funcionamiento de la plataforma.
 
 ## Importación de la API (de cara a modificar o actualizar funciones, o utilizarla localmente) (Windows y Linux) 
